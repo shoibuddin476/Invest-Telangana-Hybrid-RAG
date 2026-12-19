@@ -1,0 +1,9 @@
+[project]
+name = "Hybrid-RAG-Assistant"
+version = "1.0.0"
+description = "Hybrid RAG assistant (BM25 + FAISS) for the Invest Telangana Global Summit 2026 report"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
